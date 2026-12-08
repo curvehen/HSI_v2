@@ -72,3 +72,4 @@ run_date,ensemble_proba_up,agreement,predicted_open,predicted_high,predicted_low
 2026-12-02,0.1613,disagree,22858.9,22928.9,22502.3,22772.5,HSI
 2026-12-04,0.0194,agree_strong,22753.9,22799.9,22335.7,22630.9,HSI
 2026-12-07,0.2245,agree_strong,22271.8,22351.9,21944.6,22202.0,HSI
+2026-12-08,0.2005,disagree,22381.8,22457.3,22047.1,22306.6,HSI
