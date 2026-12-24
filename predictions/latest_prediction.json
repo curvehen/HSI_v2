@@ -1,20 +1,20 @@
 {
   "target": "HSI",
   "target_ticker": "^HSI",
-  "run_date": "2026-12-23",
-  "last_known_close": 22214.8,
-  "ensemble_proba_up": 0.654,
-  "lstm_proba_up": 0.4656,
-  "agreement": "disagree",
-  "garch_daily_vol_forecast": 0.0104,
+  "run_date": "2026-12-24",
+  "last_known_close": 22593.49,
+  "ensemble_proba_up": 0.7956,
+  "lstm_proba_up": 0.531,
+  "agreement": "agree_strong",
+  "garch_daily_vol_forecast": 0.01069,
   "predicted_ohlc": {
-    "expected_open": 22123.1,
-    "expected_high": 22323.9,
-    "expected_low": 22049.9,
-    "expected_close": 22151.5
+    "expected_open": 22527.6,
+    "expected_high": 22783.5,
+    "expected_low": 22469.2,
+    "expected_close": 22584.7
   },
-  "suggested_entry": 22123.1,
-  "suggested_stop_loss": 21815.98,
-  "suggested_take_profit": 22583.79,
-  "confidence_filter_pass": false
+  "suggested_entry": 22527.6,
+  "suggested_stop_loss": 22206.02,
+  "suggested_take_profit": 23009.97,
+  "confidence_filter_pass": true
 }
