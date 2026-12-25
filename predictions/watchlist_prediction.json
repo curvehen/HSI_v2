@@ -1,40 +1,45 @@
 {
-  "run_date": "2026-12-23",
-  "scenario_context": "平日",
-  "generated_at": "2026-12-23 07:09:12",
+  "run_date": "2026-12-25",
+  "scenario_context": "週末",
+  "generated_at": "2026-12-25 07:31:36",
   "watchlist_summary": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]",
   "results": [
     {
       "target": "HSI",
       "ticker": "^HSI",
       "sector": "—",
-      "run_date": "2026-12-23",
-      "last_known_close": 22214.801,
-      "ensemble_proba_up": 0.654,
-      "lstm_proba_up": 0.4819,
-      "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.0104,
+      "run_date": "2026-12-25",
+      "last_known_close": 22593.49,
+      "ensemble_proba_up": 0.8784,
+      "lstm_proba_up": 0.5185,
+      "agreement": "agree_strong",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01069,
       "predicted_ohlc": {
-        "expected_open": 22123.1,
-        "expected_high": 22323.9,
-        "expected_low": 22049.9,
-        "expected_close": 22151.5
+        "expected_open": 22527.6,
+        "expected_high": 22810.1,
+        "expected_low": 22479.8,
+        "expected_close": 22600.6
       },
-      "ret_1d": 0.0095,
-      "suggested_entry": 22123.1,
-      "suggested_stop_loss": 21815.976,
-      "suggested_take_profit": 22583.786,
+      "ret_1d": 0.0163,
+      "suggested_entry": 22527.6,
+      "suggested_stop_loss": 22206.023,
+      "suggested_take_profit": 23009.966,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": false,
-      "hit_rate": "70.0%",
+      "confidence_filter_pass": true,
+      "hit_rate": "65.0%",
       "hit_rate_samples": 20,
-      "RSI14": 35.6,
+      "RSI14": 51.3,
       "context_data": {
-        "RSI14": 35.6,
-        "MACD_hist": 14.0287,
+        "RSI14": 51.3,
+        "MACD_hist": 64.7089,
         "news_headlines": [
+          {
+            "title": "AI Caution Churns Asian Stock Markets",
+            "publisher": "MT Newswires",
+            "published": "2026-12-23T10:38:18Z"
+          },
           {
             "title": "XPeng opens Level 4 Robotaxi service to public in Guangzhou",
             "publisher": "Investing.com",
@@ -44,19 +49,14 @@
             "title": "US Chip Export Rules Pressure Asian Stock Markets",
             "publisher": "MT Newswires",
             "published": "2026-12-22T10:33:59Z"
-          },
-          {
-            "title": "Fading AI Anxiety Lifts Asian Stock Markets",
-            "publisher": "MT Newswires",
-            "published": "2026-12-21T10:33:32Z"
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0259,
+        "權重股平均報酬": 0.0032,
         "南向資金": null,
         "恒指期貨隱含開盤方向": null,
         "重要消息催化_初篩": null
@@ -67,55 +67,55 @@
       "target": "騰訊控股",
       "ticker": "0700.HK",
       "sector": "科技",
-      "run_date": "2026-12-23",
-      "last_known_close": 344.6,
-      "ensemble_proba_up": 0.1176,
-      "lstm_proba_up": 0.3472,
+      "run_date": "2026-12-25",
+      "last_known_close": 360.6,
+      "ensemble_proba_up": 0.2377,
+      "lstm_proba_up": 0.337,
       "agreement": "agree_strong",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01897,
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.02202,
       "predicted_ohlc": {
-        "expected_open": 343.4,
-        "expected_high": 344.8,
-        "expected_low": 335.2,
-        "expected_close": 341.3
+        "expected_open": 360.4,
+        "expected_high": 362.4,
+        "expected_low": 352.5,
+        "expected_close": 358.8
       },
-      "ret_1d": -0.0137,
-      "suggested_entry": 343.4,
-      "suggested_stop_loss": 352.657,
-      "suggested_take_profit": 329.514,
+      "ret_1d": 0.0464,
+      "suggested_entry": 360.4,
+      "suggested_stop_loss": 370.743,
+      "suggested_take_profit": 344.886,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": true,
       "hit_rate": "30.0%",
       "hit_rate_samples": 20,
-      "RSI14": 49.7,
+      "RSI14": 63.1,
       "context_data": {
-        "RSI14": 49.7,
-        "MACD_hist": 2.2087,
+        "RSI14": 63.1,
+        "MACD_hist": 3.1698,
         "news_headlines": [
           {
-            "title": "Why Tencent Holdings (SEHK:700) Is Getting Fresh Attention",
+            "title": "Nvidia stumbled in China; now Intel wants its spot",
+            "publisher": "TheStreet",
+            "published": "2026-12-24T02:37:00Z"
+          },
+          {
+            "title": "Tencent Stock Climbs as It Buys Back HK$636 Million of Shares in a Day",
+            "publisher": "GuruFocus.com",
+            "published": "2026-12-23T17:20:48Z"
+          },
+          {
+            "title": "Why Tencent Fans Might Look At ETFs After Intel Chip News",
             "publisher": "Simply Wall St.",
-            "published": "2026-12-22T23:14:43Z"
-          },
-          {
-            "title": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
-            "publisher": "GuruFocus.com",
-            "published": "2026-12-22T20:19:12Z"
-          },
-          {
-            "title": "Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
-            "publisher": "GuruFocus.com",
-            "published": "2026-12-22T20:17:09Z"
+            "published": "2026-12-23T16:09:04Z"
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0256
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -123,55 +123,55 @@
       "target": "阿里巴巴",
       "ticker": "9988.HK",
       "sector": "科技",
-      "run_date": "2026-12-23",
-      "last_known_close": 81.5,
-      "ensemble_proba_up": 0.8655,
-      "lstm_proba_up": 0.4129,
+      "run_date": "2026-12-25",
+      "last_known_close": 83.85,
+      "ensemble_proba_up": 0.5598,
+      "lstm_proba_up": 0.4393,
       "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.02651,
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.02686,
       "predicted_ohlc": {
-        "expected_open": 80.7,
-        "expected_high": 83.0,
-        "expected_low": 80.3,
-        "expected_close": 81.3
+        "expected_open": 83.3,
+        "expected_high": 84.9,
+        "expected_low": 82.5,
+        "expected_close": 83.4
       },
-      "ret_1d": -0.0349,
-      "suggested_entry": 80.7,
-      "suggested_stop_loss": 78.025,
-      "suggested_take_profit": 84.712,
+      "ret_1d": 0.0288,
+      "suggested_entry": 83.3,
+      "suggested_stop_loss": 80.464,
+      "suggested_take_profit": 87.554,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": false,
-      "hit_rate": "45.0%",
+      "hit_rate": "55.0%",
       "hit_rate_samples": 20,
-      "RSI14": 34.6,
+      "RSI14": 43.7,
       "context_data": {
-        "RSI14": 34.6,
-        "MACD_hist": 0.2919,
+        "RSI14": 43.7,
+        "MACD_hist": 0.4002,
         "news_headlines": [
           {
-            "title": "Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles",
-            "publisher": "GuruFocus.com",
-            "published": "2026-12-22T20:19:12Z"
-          },
-          {
-            "title": "Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses",
-            "publisher": "GuruFocus.com",
-            "published": "2026-12-22T20:17:09Z"
-          },
-          {
-            "title": "Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”",
+            "title": "Trump’s Team Extends the China Trade Truce to July 10, 2027. That’s Six More Months of Relief for PDD and Alibaba",
             "publisher": "TIKR",
-            "published": "2026-12-22T20:00:46Z"
+            "published": "2026-12-24T17:14:50Z"
+          },
+          {
+            "title": "Brokers Suggest Investing in Alibaba (BABA): Read This Before Placing a Bet",
+            "publisher": "Zacks",
+            "published": "2026-12-24T13:30:03Z"
+          },
+          {
+            "title": "E-Commerce Update - Digital Transformation Reshapes the Global Retail Landscape",
+            "publisher": "Simply Wall St.",
+            "published": "2026-12-24T12:37:24Z"
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0257
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -179,55 +179,55 @@
       "target": "中國移動",
       "ticker": "0941.HK",
       "sector": "電訊",
-      "run_date": "2026-12-23",
-      "last_known_close": 78.1,
-      "ensemble_proba_up": 0.567,
-      "lstm_proba_up": 0.5594,
-      "agreement": "agree_weak",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.00757,
+      "run_date": "2026-12-25",
+      "last_known_close": 79.3,
+      "ensemble_proba_up": 0.0159,
+      "lstm_proba_up": 0.4855,
+      "agreement": "agree_strong",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.00847,
       "predicted_ohlc": {
-        "expected_open": 78.1,
-        "expected_high": 78.5,
-        "expected_low": 77.9,
-        "expected_close": 78.1
+        "expected_open": 79.3,
+        "expected_high": 79.3,
+        "expected_low": 78.5,
+        "expected_close": 79.0
       },
-      "ret_1d": 0.0045,
-      "suggested_entry": 78.1,
-      "suggested_stop_loss": 77.396,
-      "suggested_take_profit": 79.155,
+      "ret_1d": 0.0154,
+      "suggested_entry": 79.3,
+      "suggested_stop_loss": 80.046,
+      "suggested_take_profit": 78.18,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": true,
-      "hit_rate": "40.0%",
+      "hit_rate": "50.0%",
       "hit_rate_samples": 20,
-      "RSI14": 51.5,
+      "RSI14": 67.3,
       "context_data": {
-        "RSI14": 51.5,
-        "MACD_hist": 0.1072,
+        "RSI14": 67.3,
+        "MACD_hist": 0.2014,
         "news_headlines": [
           {
-            "title": "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV",
-            "publisher": "Stocktwits",
-            "published": "2026-12-23T05:18:45Z"
-          },
-          {
-            "title": "Why Wall Street suddenly can't get enough of Disney",
-            "publisher": "TheStreet",
-            "published": "2026-12-23T05:03:00Z"
-          },
-          {
-            "title": "The 4 Best Stocks to Own for the Coming Decade",
+            "title": "Pinterest vs. Snap: Which Social Media Stock Is a Better Buy for 2027?",
             "publisher": "Motley Fool",
-            "published": "2026-12-23T05:01:02Z"
+            "published": "2026-12-25T05:58:39Z"
+          },
+          {
+            "title": "Why HUYA Bears Were Right Before The Drop",
+            "publisher": "Simply Wall St.",
+            "published": "2026-12-25T05:12:52Z"
+          },
+          {
+            "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+            "publisher": "Investing.com",
+            "published": "2026-12-25T04:22:05Z"
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0258
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -235,55 +235,39 @@
       "target": "友邦保險",
       "ticker": "1299.HK",
       "sector": "金融",
-      "run_date": "2026-12-23",
-      "last_known_close": 71.65,
-      "ensemble_proba_up": 0.5901,
-      "lstm_proba_up": 0.492,
-      "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01744,
+      "run_date": "2026-12-25",
+      "last_known_close": 73.05,
+      "ensemble_proba_up": 0.8424,
+      "lstm_proba_up": 0.5011,
+      "agreement": "agree_strong",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.0176,
       "predicted_ohlc": {
-        "expected_open": 71.4,
-        "expected_high": 72.5,
-        "expected_low": 70.9,
-        "expected_close": 71.5
+        "expected_open": 72.9,
+        "expected_high": 74.5,
+        "expected_low": 72.6,
+        "expected_close": 73.3
       },
-      "ret_1d": 0.0228,
-      "suggested_entry": 71.4,
-      "suggested_stop_loss": 69.425,
-      "suggested_take_profit": 74.362,
+      "ret_1d": 0.0195,
+      "suggested_entry": 72.9,
+      "suggested_stop_loss": 70.943,
+      "suggested_take_profit": 75.836,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": false,
+      "confidence_filter_pass": true,
       "hit_rate": "65.0%",
       "hit_rate_samples": 20,
-      "RSI14": 43.1,
+      "RSI14": 42.0,
       "context_data": {
-        "RSI14": 43.1,
-        "MACD_hist": -0.3513,
-        "news_headlines": [
-          {
-            "title": "AIA Group (SEHK:1299) Stock May Be 46% Undervalued On Returns",
-            "publisher": "Simply Wall St.",
-            "published": "2026-11-29T00:19:40Z"
-          },
-          {
-            "title": "Zacks Industry Outlook Highlights AIA, Manulife Financial, Sun Life Financial, Reinsurance Group of America and Baldwin Insurance",
-            "publisher": "Zacks",
-            "published": "2026-11-23T12:08:00Z"
-          },
-          {
-            "title": "5 Life Insurance Stocks to Watch Amid Rising Private Credit Risks",
-            "publisher": "Zacks",
-            "published": "2026-11-20T16:44:00Z"
-          }
-        ],
+        "RSI14": 42.0,
+        "MACD_hist": -0.1079,
+        "news_headlines": [],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0257
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -291,32 +275,32 @@
       "target": "香港交易所",
       "ticker": "0388.HK",
       "sector": "金融",
-      "run_date": "2026-12-23",
-      "last_known_close": 353.4,
-      "ensemble_proba_up": 0.8624,
-      "lstm_proba_up": 0.5051,
-      "agreement": "agree_strong",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01261,
+      "run_date": "2026-12-25",
+      "last_known_close": 357.8,
+      "ensemble_proba_up": 0.8992,
+      "lstm_proba_up": 0.4548,
+      "agreement": "disagree",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.0129,
       "predicted_ohlc": {
-        "expected_open": 350.4,
-        "expected_high": 356.2,
-        "expected_low": 349.4,
-        "expected_close": 351.9
+        "expected_open": 355.5,
+        "expected_high": 361.3,
+        "expected_low": 354.6,
+        "expected_close": 357.0
       },
-      "ret_1d": 0.0006,
-      "suggested_entry": 350.4,
-      "suggested_stop_loss": 343.757,
-      "suggested_take_profit": 360.364,
+      "ret_1d": 0.0125,
+      "suggested_entry": 355.5,
+      "suggested_stop_loss": 349.029,
+      "suggested_take_profit": 365.207,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": true,
-      "hit_rate": "80.0%",
+      "confidence_filter_pass": false,
+      "hit_rate": "90.0%",
       "hit_rate_samples": 20,
-      "RSI14": 27.9,
+      "RSI14": 40.7,
       "context_data": {
-        "RSI14": 27.9,
-        "MACD_hist": -0.4831,
+        "RSI14": 40.7,
+        "MACD_hist": 0.0084,
         "news_headlines": [
           {
             "title": "Hong Kong weighs 15.5-hour trading day as Wall Street moves into Asian hours",
@@ -335,11 +319,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0256
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -347,32 +331,32 @@
       "target": "美團",
       "ticker": "3690.HK",
       "sector": "科技",
-      "run_date": "2026-12-23",
-      "last_known_close": 68.35,
-      "ensemble_proba_up": 0.3669,
-      "lstm_proba_up": 0.4445,
-      "agreement": "agree_weak",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.0297,
+      "run_date": "2026-12-25",
+      "last_known_close": 70.95,
+      "ensemble_proba_up": 0.8823,
+      "lstm_proba_up": 0.4549,
+      "agreement": "disagree",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.03051,
       "predicted_ohlc": {
-        "expected_open": 68.1,
-        "expected_high": 68.7,
-        "expected_low": 66.5,
-        "expected_close": 67.9
+        "expected_open": 70.9,
+        "expected_high": 73.3,
+        "expected_low": 70.5,
+        "expected_close": 71.5
       },
-      "ret_1d": -0.013,
-      "suggested_entry": 68.1,
-      "suggested_stop_loss": 70.704,
-      "suggested_take_profit": 64.195,
+      "ret_1d": 0.038,
+      "suggested_entry": 70.9,
+      "suggested_stop_loss": 68.196,
+      "suggested_take_profit": 74.955,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": true,
+      "confidence_filter_pass": false,
       "hit_rate": "40.0%",
       "hit_rate_samples": 20,
-      "RSI14": 54.9,
+      "RSI14": 64.9,
       "context_data": {
-        "RSI14": 54.9,
-        "MACD_hist": 0.3177,
+        "RSI14": 64.9,
+        "MACD_hist": 0.4256,
         "news_headlines": [
           {
             "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
@@ -391,11 +375,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0258
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -403,33 +387,38 @@
       "target": "滙豐控股",
       "ticker": "0005.HK",
       "sector": "金融",
-      "run_date": "2026-12-23",
-      "last_known_close": 120.9,
-      "ensemble_proba_up": 0.6123,
-      "lstm_proba_up": 0.425,
+      "run_date": "2026-12-25",
+      "last_known_close": 123.0,
+      "ensemble_proba_up": 0.9618,
+      "lstm_proba_up": 0.3222,
       "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01529,
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01544,
       "predicted_ohlc": {
-        "expected_open": 120.2,
-        "expected_high": 121.9,
-        "expected_low": 119.4,
-        "expected_close": 120.4
+        "expected_open": 122.4,
+        "expected_high": 125.3,
+        "expected_low": 122.1,
+        "expected_close": 123.3
       },
-      "ret_1d": 0.0109,
-      "suggested_entry": 120.2,
-      "suggested_stop_loss": 117.336,
-      "suggested_take_profit": 124.496,
+      "ret_1d": 0.0174,
+      "suggested_entry": 122.4,
+      "suggested_stop_loss": 119.407,
+      "suggested_take_profit": 126.889,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": false,
-      "hit_rate": "65.0%",
+      "hit_rate": "75.0%",
       "hit_rate_samples": 20,
-      "RSI14": 27.4,
+      "RSI14": 29.6,
       "context_data": {
-        "RSI14": 27.4,
-        "MACD_hist": -0.2776,
+        "RSI14": 29.6,
+        "MACD_hist": 0.0667,
         "news_headlines": [
+          {
+            "title": "Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal",
+            "publisher": "GuruFocus.com",
+            "published": "2026-12-23T18:33:42Z"
+          },
           {
             "title": "Is HSBC Holdings (LSE:HSBA) Still Cheap After Its Buyback And Dividend Lift?",
             "publisher": "Simply Wall St.",
@@ -439,19 +428,14 @@
             "title": "AI Sentiment Has “Never Been More Negative” Since HSBC Started Tracking It. Time to Buy Nvidia?",
             "publisher": "TIKR",
             "published": "2026-12-21T15:06:57Z"
-          },
-          {
-            "title": "HSBC Sees Few Near-Term Drivers for a Sustained Recovery in Equity Market Sentiment",
-            "publisher": "InvestorsHub",
-            "published": "2026-12-20T15:38:42Z"
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0258
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -459,32 +443,32 @@
       "target": "小米集團",
       "ticker": "1810.HK",
       "sector": "科技",
-      "run_date": "2026-12-23",
-      "last_known_close": 24.46,
-      "ensemble_proba_up": 0.3949,
-      "lstm_proba_up": 0.4465,
-      "agreement": "agree_weak",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.02612,
+      "run_date": "2026-12-25",
+      "last_known_close": 24.7,
+      "ensemble_proba_up": 0.8464,
+      "lstm_proba_up": 0.44,
+      "agreement": "disagree",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.02566,
       "predicted_ohlc": {
-        "expected_open": 24.4,
-        "expected_high": 24.6,
-        "expected_low": 23.9,
-        "expected_close": 24.3
+        "expected_open": 24.6,
+        "expected_high": 25.3,
+        "expected_low": 24.5,
+        "expected_close": 24.8
       },
-      "ret_1d": -0.0097,
-      "suggested_entry": 24.4,
-      "suggested_stop_loss": 25.209,
-      "suggested_take_profit": 23.187,
+      "ret_1d": 0.0098,
+      "suggested_entry": 24.6,
+      "suggested_stop_loss": 23.804,
+      "suggested_take_profit": 25.794,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": true,
+      "confidence_filter_pass": false,
       "hit_rate": "100.0%",
       "hit_rate_samples": 20,
-      "RSI14": 45.9,
+      "RSI14": 52.4,
       "context_data": {
-        "RSI14": 45.9,
-        "MACD_hist": 0.034,
+        "RSI14": 52.4,
+        "MACD_hist": 0.068,
         "news_headlines": [
           {
             "title": "Michael Burry Doubles Down on Beaten-Down Hong Kong Stocks",
@@ -503,11 +487,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0257
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -515,55 +499,39 @@
       "target": "中國平安",
       "ticker": "2318.HK",
       "sector": "金融",
-      "run_date": "2026-12-23",
-      "last_known_close": 49.86,
-      "ensemble_proba_up": 0.7702,
-      "lstm_proba_up": 0.4725,
+      "run_date": "2026-12-25",
+      "last_known_close": 50.85,
+      "ensemble_proba_up": 0.6487,
+      "lstm_proba_up": 0.499,
       "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01387,
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01446,
       "predicted_ohlc": {
-        "expected_open": 49.6,
-        "expected_high": 50.3,
-        "expected_low": 49.5,
-        "expected_close": 49.8
+        "expected_open": 50.8,
+        "expected_high": 51.3,
+        "expected_low": 50.5,
+        "expected_close": 50.8
       },
-      "ret_1d": 0.0052,
-      "suggested_entry": 49.6,
-      "suggested_stop_loss": 48.732,
-      "suggested_take_profit": 50.902,
+      "ret_1d": 0.0199,
+      "suggested_entry": 50.8,
+      "suggested_stop_loss": 49.897,
+      "suggested_take_profit": 52.154,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": false,
       "hit_rate": "80.0%",
       "hit_rate_samples": 20,
-      "RSI14": 16.7,
+      "RSI14": 35.6,
       "context_data": {
-        "RSI14": 16.7,
-        "MACD_hist": -0.222,
-        "news_headlines": [
-          {
-            "title": "China Stock Market Support Puts Ping An Insurance Stock In Focus",
-            "publisher": "Simply Wall St.",
-            "published": "2026-11-27T16:13:30Z"
-          },
-          {
-            "title": "Are Investors Undervaluing Ping An Insurance Co. of China (PNGAY) Right Now?",
-            "publisher": "Zacks",
-            "published": "2026-09-18T13:40:03Z"
-          },
-          {
-            "title": "Here's Why Ping An Insurance Co. of China (PNGAY) Looks Ripe for Bottom Fishing",
-            "publisher": "Zacks",
-            "published": "2026-09-16T13:55:02Z"
-          }
-        ],
+        "RSI14": 35.6,
+        "MACD_hist": -0.1187,
+        "news_headlines": [],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0254
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -571,32 +539,32 @@
       "target": "新鴻基地產",
       "ticker": "0016.HK",
       "sector": "地產",
-      "run_date": "2026-12-23",
-      "last_known_close": 105.0,
-      "ensemble_proba_up": 0.7204,
-      "lstm_proba_up": 0.4696,
-      "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01412,
+      "run_date": "2026-12-25",
+      "last_known_close": 105.6,
+      "ensemble_proba_up": 0.8529,
+      "lstm_proba_up": 0.5105,
+      "agreement": "agree_strong",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01361,
       "predicted_ohlc": {
-        "expected_open": 104.3,
-        "expected_high": 106.1,
-        "expected_low": 103.8,
-        "expected_close": 104.6
+        "expected_open": 105.1,
+        "expected_high": 107.1,
+        "expected_low": 104.7,
+        "expected_close": 105.6
       },
-      "ret_1d": 0.0145,
-      "suggested_entry": 104.3,
-      "suggested_stop_loss": 101.871,
-      "suggested_take_profit": 107.943,
+      "ret_1d": 0.0057,
+      "suggested_entry": 105.1,
+      "suggested_stop_loss": 102.779,
+      "suggested_take_profit": 108.582,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": false,
+      "confidence_filter_pass": true,
       "hit_rate": "80.0%",
       "hit_rate_samples": 20,
-      "RSI14": 33.3,
+      "RSI14": 38.0,
       "context_data": {
-        "RSI14": 33.3,
-        "MACD_hist": -0.4885,
+        "RSI14": 38.0,
+        "MACD_hist": -0.306,
         "news_headlines": [
           {
             "title": "Sun Hung Kai Properties (SEHK:16) Stock Looks Overvalued After Its 51% Run",
@@ -615,11 +583,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0254
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -627,32 +595,32 @@
       "target": "銀河娛樂",
       "ticker": "0027.HK",
       "sector": "博彩",
-      "run_date": "2026-12-23",
-      "last_known_close": 31.24,
-      "ensemble_proba_up": 0.5819,
-      "lstm_proba_up": 0.4897,
+      "run_date": "2026-12-25",
+      "last_known_close": 30.8,
+      "ensemble_proba_up": 0.7458,
+      "lstm_proba_up": 0.4969,
       "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.02039,
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.02028,
       "predicted_ohlc": {
-        "expected_open": 31.1,
-        "expected_high": 31.6,
-        "expected_low": 30.9,
-        "expected_close": 31.2
+        "expected_open": 30.7,
+        "expected_high": 31.4,
+        "expected_low": 30.6,
+        "expected_close": 30.9
       },
-      "ret_1d": 0.0216,
-      "suggested_entry": 31.1,
-      "suggested_stop_loss": 30.274,
-      "suggested_take_profit": 32.339,
+      "ret_1d": -0.0141,
+      "suggested_entry": 30.7,
+      "suggested_stop_loss": 29.877,
+      "suggested_take_profit": 31.934,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": false,
       "hit_rate": "50.0%",
       "hit_rate_samples": 20,
-      "RSI14": 37.4,
+      "RSI14": 38.3,
       "context_data": {
-        "RSI14": 37.4,
-        "MACD_hist": -0.2058,
+        "RSI14": 38.3,
+        "MACD_hist": -0.1884,
         "news_headlines": [
           {
             "title": "Galaxy Entertainment Group (SEHK:27) Stock Could Be 23% Undervalued On Cash Flow Grounds",
@@ -671,11 +639,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0255
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -683,55 +651,39 @@
       "target": "中國海洋石油",
       "ticker": "0883.HK",
       "sector": "能源",
-      "run_date": "2026-12-23",
-      "last_known_close": 21.6,
-      "ensemble_proba_up": 0.8265,
-      "lstm_proba_up": 0.5101,
-      "agreement": "agree_strong",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01349,
+      "run_date": "2026-12-25",
+      "last_known_close": 22.06,
+      "ensemble_proba_up": 0.1794,
+      "lstm_proba_up": 0.5093,
+      "agreement": "disagree",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01463,
       "predicted_ohlc": {
-        "expected_open": 21.6,
-        "expected_high": 21.9,
-        "expected_low": 21.5,
-        "expected_close": 21.6
+        "expected_open": 22.1,
+        "expected_high": 22.1,
+        "expected_low": 21.7,
+        "expected_close": 22.0
       },
-      "ret_1d": 0.0065,
-      "suggested_entry": 21.6,
-      "suggested_stop_loss": 21.221,
-      "suggested_take_profit": 22.168,
+      "ret_1d": 0.0213,
+      "suggested_entry": 22.1,
+      "suggested_stop_loss": 22.526,
+      "suggested_take_profit": 21.461,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": true,
-      "hit_rate": "90.0%",
+      "confidence_filter_pass": false,
+      "hit_rate": "100.0%",
       "hit_rate_samples": 20,
-      "RSI14": 56.5,
+      "RSI14": 63.6,
       "context_data": {
-        "RSI14": 56.5,
-        "MACD_hist": 0.1185,
-        "news_headlines": [
-          {
-            "title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
-            "publisher": "Oilprice.com",
-            "published": "2026-12-17T00:00:00Z"
-          },
-          {
-            "title": "3 Oil And Gas Stocks Investors Are Watching As Brent Nears $100",
-            "publisher": "Simply Wall St.",
-            "published": "2026-11-27T09:10:35Z"
-          },
-          {
-            "title": "Guyana Oil Boom Rekindles Frontier Drilling Appetite",
-            "publisher": "Oilprice.com",
-            "published": "2026-11-20T00:00:00Z"
-          }
-        ],
+        "RSI14": 63.6,
+        "MACD_hist": 0.1488,
+        "news_headlines": [],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0253
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -739,33 +691,38 @@
       "target": "工商銀行",
       "ticker": "1398.HK",
       "sector": "金融",
-      "run_date": "2026-12-23",
-      "last_known_close": 7.885,
-      "ensemble_proba_up": 0.6096,
-      "lstm_proba_up": 0.4657,
+      "run_date": "2026-12-25",
+      "last_known_close": 7.93,
+      "ensemble_proba_up": 0.9391,
+      "lstm_proba_up": 0.4561,
       "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01293,
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01274,
       "predicted_ohlc": {
         "expected_open": 7.9,
-        "expected_high": 8.0,
-        "expected_low": 7.8,
-        "expected_close": 7.9
+        "expected_high": 8.1,
+        "expected_low": 7.9,
+        "expected_close": 8.0
       },
-      "ret_1d": 0.0234,
+      "ret_1d": 0.0057,
       "suggested_entry": 7.9,
       "suggested_stop_loss": 7.725,
-      "suggested_take_profit": 8.163,
+      "suggested_take_profit": 8.162,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": false,
-      "hit_rate": "75.0%",
+      "hit_rate": "65.0%",
       "hit_rate_samples": 20,
-      "RSI14": 55.8,
+      "RSI14": 60.0,
       "context_data": {
-        "RSI14": 55.8,
-        "MACD_hist": 0.0221,
+        "RSI14": 60.0,
+        "MACD_hist": 0.0364,
         "news_headlines": [
+          {
+            "title": "Industrial & Commercial Bank of China (IDCBY) Is a Great Choice for 'Trend' Investors, Here's Why",
+            "publisher": "Zacks",
+            "published": "2026-12-23T12:55:02Z"
+          },
           {
             "title": "Best Income Stocks to Buy for December 16th",
             "publisher": "Zacks",
@@ -775,19 +732,14 @@
             "title": "Is Industrial & Commercial Bank of China (IDCBY) Stock Undervalued Right Now?",
             "publisher": "Zacks",
             "published": "2026-12-15T13:40:03Z"
-          },
-          {
-            "title": "Turk Telekom expands club loan with yuan tranche",
-            "publisher": "IntelliNews",
-            "published": "2026-12-15T00:06:26Z"
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0251
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -795,32 +747,32 @@
       "target": "中國銀行",
       "ticker": "3988.HK",
       "sector": "金融",
-      "run_date": "2026-12-23",
-      "last_known_close": 5.98,
-      "ensemble_proba_up": 0.5711,
-      "lstm_proba_up": 0.4917,
+      "run_date": "2026-12-25",
+      "last_known_close": 6.015,
+      "ensemble_proba_up": 0.8433,
+      "lstm_proba_up": 0.4372,
       "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01234,
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01197,
       "predicted_ohlc": {
         "expected_open": 6.0,
         "expected_high": 6.1,
-        "expected_low": 5.9,
+        "expected_low": 6.0,
         "expected_close": 6.0
       },
-      "ret_1d": 0.0222,
+      "ret_1d": 0.0059,
       "suggested_entry": 6.0,
-      "suggested_stop_loss": 5.858,
-      "suggested_take_profit": 6.213,
+      "suggested_stop_loss": 5.861,
+      "suggested_take_profit": 6.209,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": false,
-      "hit_rate": "85.0%",
+      "hit_rate": "75.0%",
       "hit_rate_samples": 20,
-      "RSI14": 52.2,
+      "RSI14": 61.8,
       "context_data": {
-        "RSI14": 52.2,
-        "MACD_hist": 0.0194,
+        "RSI14": 61.8,
+        "MACD_hist": 0.0315,
         "news_headlines": [
           {
             "title": "Turk Telekom expands club loan with yuan tranche",
@@ -839,11 +791,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0255
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -851,32 +803,32 @@
       "target": "中電控股",
       "ticker": "0002.HK",
       "sector": "公用",
-      "run_date": "2026-12-23",
-      "last_known_close": 76.8,
-      "ensemble_proba_up": 0.0501,
-      "lstm_proba_up": 0.5239,
+      "run_date": "2026-12-25",
+      "last_known_close": 76.55,
+      "ensemble_proba_up": 0.8987,
+      "lstm_proba_up": 0.4959,
       "agreement": "disagree",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01145,
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01107,
       "predicted_ohlc": {
-        "expected_open": 76.7,
-        "expected_high": 76.9,
-        "expected_low": 75.4,
-        "expected_close": 76.3
+        "expected_open": 76.5,
+        "expected_high": 77.7,
+        "expected_low": 76.3,
+        "expected_close": 76.8
       },
-      "ret_1d": 0.0226,
-      "suggested_entry": 76.7,
-      "suggested_stop_loss": 78.064,
-      "suggested_take_profit": 74.654,
+      "ret_1d": -0.0033,
+      "suggested_entry": 76.5,
+      "suggested_stop_loss": 75.154,
+      "suggested_take_profit": 78.52,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
       "confidence_filter_pass": false,
       "hit_rate": "55.0%",
       "hit_rate_samples": 20,
-      "RSI14": 44.3,
+      "RSI14": 40.6,
       "context_data": {
-        "RSI14": 44.3,
-        "MACD_hist": -0.3985,
+        "RSI14": 40.6,
+        "MACD_hist": -0.3224,
         "news_headlines": [
           {
             "title": "AVA vs. CLPHY: Which Stock Is the Better Value Option?",
@@ -895,11 +847,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0257
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -907,32 +859,32 @@
       "target": "長和",
       "ticker": "0001.HK",
       "sector": "地產",
-      "run_date": "2026-12-23",
-      "last_known_close": 63.5,
-      "ensemble_proba_up": 0.8912,
-      "lstm_proba_up": 0.5148,
-      "agreement": "agree_strong",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.01571,
+      "run_date": "2026-12-25",
+      "last_known_close": 64.0,
+      "ensemble_proba_up": 0.7339,
+      "lstm_proba_up": 0.4908,
+      "agreement": "disagree",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.01468,
       "predicted_ohlc": {
-        "expected_open": 63.2,
-        "expected_high": 64.4,
-        "expected_low": 63.0,
-        "expected_close": 63.5
+        "expected_open": 63.8,
+        "expected_high": 64.8,
+        "expected_low": 63.6,
+        "expected_close": 64.0
       },
-      "ret_1d": 0.0201,
-      "suggested_entry": 63.2,
-      "suggested_stop_loss": 61.907,
-      "suggested_take_profit": 65.139,
+      "ret_1d": 0.0079,
+      "suggested_entry": 63.8,
+      "suggested_stop_loss": 62.546,
+      "suggested_take_profit": 65.68,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": true,
+      "confidence_filter_pass": false,
       "hit_rate": "65.0%",
       "hit_rate_samples": 20,
-      "RSI14": 32.2,
+      "RSI14": 37.9,
       "context_data": {
-        "RSI14": 32.2,
-        "MACD_hist": -0.2354,
+        "RSI14": 37.9,
+        "MACD_hist": -0.1025,
         "news_headlines": [
           {
             "title": "AS Watson aims for dual listing in Hong Kong and London by year end – report",
@@ -951,11 +903,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.0259
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -963,55 +915,55 @@
       "target": " 比亞迪股份",
       "ticker": "1211.HK",
       "sector": "汽車",
-      "run_date": "2026-12-23",
-      "last_known_close": 56.15,
-      "ensemble_proba_up": 0.2145,
-      "lstm_proba_up": 0.4709,
-      "agreement": "agree_strong",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.02796,
+      "run_date": "2026-12-25",
+      "last_known_close": 56.55,
+      "ensemble_proba_up": 0.6265,
+      "lstm_proba_up": 0.4634,
+      "agreement": "disagree",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.02743,
       "predicted_ohlc": {
-        "expected_open": 55.9,
-        "expected_high": 56.3,
-        "expected_low": 53.9,
-        "expected_close": 55.4
+        "expected_open": 56.3,
+        "expected_high": 57.9,
+        "expected_low": 55.7,
+        "expected_close": 56.5
       },
-      "ret_1d": -0.0027,
-      "suggested_entry": 55.9,
-      "suggested_stop_loss": 58.354,
-      "suggested_take_profit": 52.22,
+      "ret_1d": 0.0071,
+      "suggested_entry": 56.3,
+      "suggested_stop_loss": 53.839,
+      "suggested_take_profit": 59.991,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": true,
+      "confidence_filter_pass": false,
       "hit_rate": "60.0%",
       "hit_rate_samples": 20,
-      "RSI14": 51.1,
+      "RSI14": 52.1,
       "context_data": {
-        "RSI14": 51.1,
-        "MACD_hist": 0.5268,
+        "RSI14": 52.1,
+        "MACD_hist": 0.5689,
         "news_headlines": [
           {
-            "title": "The 3 events that shaped Tesla in 2026",
-            "publisher": "Yahoo Finance Video",
-            "published": "2026-12-22T13:59:30Z"
+            "title": "Update: Market Chatter: Toyota, Nissan Mull Hybrid Engine Supply Deal, Equity Tie-Up",
+            "publisher": "MT Newswires",
+            "published": "2026-12-24T12:00:00Z"
           },
           {
-            "title": "Europe Car Sales Extend Gains as Chinese Rivals Turn Up Pressure",
-            "publisher": "Bloomberg",
-            "published": "2026-12-22T05:00:00Z"
+            "title": "Warren Buffett’s Berkshire made an estimated $7 billion on BYD. Now Michael Burry owns the stock too",
+            "publisher": "Fortune",
+            "published": "2026-12-24T08:39:00Z"
           },
           {
-            "title": "BYD Just Sold Half a Million Vehicles in a Month. Here's the Bad News.",
-            "publisher": "Motley Fool",
-            "published": "2026-12-21T15:54:02Z"
+            "title": "Update: Market Chatter: Toyota, Nissan Mull Hybrid Engine Supply Deal, Equity Tie-Up",
+            "publisher": "MT Newswires",
+            "published": "2026-12-23T16:31:13Z"
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.026
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     },
@@ -1019,32 +971,32 @@
       "target": "信義光能",
       "ticker": "0968.HK",
       "sector": "光伏",
-      "run_date": "2026-12-23",
-      "last_known_close": 1.77,
-      "ensemble_proba_up": 0.3771,
-      "lstm_proba_up": 0.4354,
-      "agreement": "agree_weak",
-      "regime": "NEUTRAL",
-      "garch_daily_vol_forecast": 0.02671,
+      "run_date": "2026-12-25",
+      "last_known_close": 1.775,
+      "ensemble_proba_up": 0.7269,
+      "lstm_proba_up": 0.4597,
+      "agreement": "disagree",
+      "regime": "LOW_VOL",
+      "garch_daily_vol_forecast": 0.02635,
       "predicted_ohlc": {
         "expected_open": 1.8,
         "expected_high": 1.8,
-        "expected_low": 1.7,
+        "expected_low": 1.8,
         "expected_close": 1.8
       },
-      "ret_1d": -0.0084,
+      "ret_1d": 0.0028,
       "suggested_entry": 1.8,
-      "suggested_stop_loss": 1.863,
-      "suggested_take_profit": 1.706,
+      "suggested_stop_loss": 1.736,
+      "suggested_take_profit": 1.895,
       "risk_reward_ratio": 1.5,
       "risk_reward_rating": "良",
-      "confidence_filter_pass": true,
+      "confidence_filter_pass": false,
       "hit_rate": "60.0%",
       "hit_rate_samples": 20,
       "RSI14": 66.7,
       "context_data": {
         "RSI14": 66.7,
-        "MACD_hist": 0.0196,
+        "MACD_hist": 0.019,
         "news_headlines": [
           {
             "title": "Has Xinyi Solar Holdings (SEHK:968) Fallen Far Enough To Look Fully Priced?",
@@ -1058,11 +1010,11 @@
           }
         ],
         "美股隔夜": {
-          "sp500_ret": 0.0,
-          "nasdaq_ret": 0.0
+          "sp500_ret": 0.0071,
+          "nasdaq_ret": 0.0063
         },
         "人民幣匯率變動": NaN,
-        "權重股平均報酬": 0.026
+        "權重股平均報酬": 0.0032
       },
       "llm_analysis": "[LLM分析暫時無法生成: 環境變數OPENROUTER_API_KEY未設定]"
     }
